@@ -1,0 +1,39 @@
+name: Report a bug
+description: Something is broken or doesn't look right
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, and what did you expect instead? Screenshots help.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Which game or page?
+      placeholder: Solitaire
+    validations:
+      required: true
+  - type: input
+    id: deal
+    attributes:
+      label: Deal number
+      description: For card games, open the Menu to find it. It lets us play the same cards.
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: iPhone, Safari
+    validations:
+      required: true
+  - type: checkboxes
+    id: ways
+    attributes:
+      label: Were you using any of these?
+      options:
+        - label: Keyboard only
+        - label: A screen reader
+        - label: The installed app
+        - label: Playing offline

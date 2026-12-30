@@ -1,0 +1,15 @@
+name: Suggest a game or feature
+description: Something you'd like to play, or a way to make a game better
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What's your idea?
+      description: For a new game, include any house rules or variations you like.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would you like it?
