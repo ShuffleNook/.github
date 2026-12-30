@@ -2,6 +2,8 @@
 
 **Classic games, free for everyone.** No ads, no charge and no account needed to play.
 
+**[Play at shufflenook.com](https://shufflenook.com)**
+
 So many sites now charge for classic games or bury them in ads. We think anyone should be able to sit down and play.
 
 **Ready now:** Klondike solitaire, with hints, undo, numbered deals you can share, and offline play.
